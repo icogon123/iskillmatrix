@@ -6,7 +6,7 @@ import {
   container, SectionHeader, TextLink, CourseCard, CourseGridSkeleton, AboutSection, TeamSection, WhyUsSection, VisionMissionSection, Steps, TestimonialsSection,
   FaqSection, CtaBand, LoadError,
 } from './sections';
-// import ImagePopup from './ImagePopup';
+
 
 export default function Home() {
   usePageTitle();
@@ -19,8 +19,7 @@ export default function Home() {
       <HeroSlider />
       <AboutSection />
       <TeamSection />
-      {/* <ImagePopup />
-      <FeaturedImageSection /> */}
+   
       <WhyUsSection />
 
       {/* Popular courses */}
